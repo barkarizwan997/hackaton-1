@@ -1,0 +1,23 @@
+@media  screen and (min-width: 768px) {
+    .cards-overlay {
+        width: 40rem;
+    }
+}
+
+@media screen and (max-width: 992px) {
+    .cards-overlay {
+        margin-top: 0 !important;
+    }
+}
+
+@media screen and (max-width: 491px) {
+    h1{
+        font-weight: 800;
+    }
+}
+
+@media screen and (max-width:523px){
+    .container-fluid .btn{
+        font-size: 8px !important;
+    }
+}
